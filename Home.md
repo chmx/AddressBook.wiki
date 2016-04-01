@@ -32,8 +32,8 @@ Featured RDBMS:
 CRUD examples will be provided in some programming/scripting languages:
 
 * Java
-** BeanShell scripting
-** Nashorn JS scripting
+ * BeanShell scripting
+ * Nashorn JS scripting
 * PHP
 * .NET/C#
 * etc.
